@@ -338,6 +338,7 @@ ___
 **Resources:** [Resources](./Programming) 
 
 **C/C++/C#**
+- [LowLevel.TV Academy](https://lowlevel.academy)
 - [Edube C++](https://edube.org/study/cppe1)
 
 **JavaScript**
@@ -382,7 +383,7 @@ ___
 - [Free Taxidermy School Online](https://www.freetaxidermyschool.com/)
 
 ### Trains
-- [Model Train Stuff]([https://google.com](https://modeltrainstuff.com/)
+- [Model Train Stuff](https://modeltrainstuff.com/)
 
 ### UAV Operations
 - [US Department of the Interior UAS Training](https://www.doi.gov/aviation/uas/training)
