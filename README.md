@@ -254,6 +254,9 @@ ___
 
 ### Herpetology
 - [How to be a Herpetologist](https://ssarherps.org/all-about-herps/how-to-be-a-herpetologist/)
+- [Herpetology Resources](https://ssarherps.org/all-about-herps/herpetology-resources-2/)
+- [American Society of Ichthyologists and Herpetologists](https://www.asih.org/)
+- [Herpetologist's League](https://herpetologistsleague.org/)
 
 ### HVACR
 - [NCCER HVACR Levels 1-4](https://www.nccer.org/craft-catalog/hvacr/)
