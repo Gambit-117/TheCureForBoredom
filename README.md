@@ -45,6 +45,7 @@ Coursework is organized in an alphabetized index with hyperlinks to available on
 - [Geocaching](#geocaching)
 - [Geographic Information Systems](#geographic-information-systems)
 ### H
+- [Herpetology](#herpetology)
 - [HVACR](#hvacr)
 ### I
 - [Internet of Things](#internet-of-things)
@@ -250,6 +251,9 @@ ___
 
 ### Geographic Information Systems
 - [Esri Technical Certifications](https://www.esri.com/training/certification-find-exam/search/)
+
+### Herpetology
+- [How to be a Herpetologist](https://ssarherps.org/all-about-herps/how-to-be-a-herpetologist/)
 
 ### HVACR
 - [NCCER HVACR Levels 1-4](https://www.nccer.org/craft-catalog/hvacr/)
